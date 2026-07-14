@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+}
+
+main{
+  height: 100%;
+  width: 100%;
+  background-image: url(https://4kwallpapers.com/images/wallpapers/windows-11-dark-mode-blue-stock-official-3840x2160-5630.jpg);
+  background-size: cover;
+  position: relative;
+}
+
+#bottombar{
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  top: 95%;
+  background-color: #D1D1D1;
+  
+}
+
+img{
+  height: 100%;
+  width:auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  object-fit: contain;
+  object-position: center;
+transform: translate(-50%,-50%);
+}
